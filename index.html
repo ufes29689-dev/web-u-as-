@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nails & Style | Catálogo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5;
+            color: #5c1d39;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+            color: white;
+            padding: 30px 20px;
+            border-bottom-left-radius: 25px;
+            border-bottom-right-radius: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 8px 0 0 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .container {
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+        h2 {
+            color: #880e4f;
+            font-size: 20px;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            padding: 10px 0;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            background-color: #fce4ec;
+        }
+        .card-text {
+            padding: 10px;
+            font-size: 13px;
+            font-weight: bold;
+            color: #ad1457;
+        }
+        .contacto {
+            margin-top: 30px;
+            padding-bottom: 30px;
+        }
+        .boton-whatsapp {
+            display: block;
+            width: 85%;
+            max-width: 300px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            background: linear-gradient(135deg, #25d366, #1ebe5d);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Nails & Style</h1>
+        <p>Especialistas en acrílico, gelish y diseños únicos</p>
+    </header>
+
+    <div class="container">
+        <h2>Nuestros Trabajos</h2>
+        <div class="galeria">
+            <div class="card">
+                <img src="una1.jpg" alt="Diseño 1" onerror="this.src='https://images.unsplash.com/photo-1632345031435-877f86c20d1b?w=300&auto=format&fit=crop&q=60'">
+                <div class="card-text">Estilo Acrílico</div>
+            </div>
+            <div class="card">
+                <img src="una2.jpg" alt="Diseño 2" onerror="this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?w=300&auto=format&fit=crop&q=60'">
+                <div class="card-text">Efecto Gelish</div>
+            </div>
+        </div>
+
+        <div class="contacto">
+            <a href="https://wa.me/5217207882605?text=Hola,%20me%20interesa%20agendar%20una%20cita%20para%20uñas" class="boton-whatsapp" target="_blank">📅 Agendar Cita por WhatsApp</a>
+        </div>
+    </div>
+</body>
+</html>

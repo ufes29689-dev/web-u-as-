@@ -1,0 +1,6 @@
+body { font-family: sans-serif; text-align: center; background-color: #fce4ec; color: #880e4f; }
+header { padding: 20px; }
+.galeria { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 20px; }
+.card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 150px; height: 150px; }
+.boton-whatsapp { display: inline-block; padding: 15px 25px; background-color: #25d366; color: white; text-decoration: none; border-radius: 25px; margin-top: 20px; font-weight: bold; }
+
